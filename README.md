@@ -10,7 +10,6 @@ Ashray is a **Core PHP** web platform designed to connect landlords and renters,
 - [Technologies Used](#technologies-used)
 - [Installation](#installation)
 - [Usage](#usage)
-- [Project Structure](#project-structure)
 - [Future Enhancements](#future-enhancements)
 - [Connect With Me](#Connect-with-me)
 
@@ -81,20 +80,6 @@ Landlords: Register and list properties, edit listings, view renter inquiries.
 Renters: Browse and filter properties, contact landlords directly.
 
 Admin: Manage users, listings, and categories from a centralized dashboard.
-
----
-
-## Project Structure
-
-Ashray/
-│
-├── images/         # images
-├── assets/         # CSS, JS, images
-├── uploads/        # uploaded images
-├── vendor/         # Vendor Panel pages
-├── Contact.php     # Contact Page
-├── index.php       # Landing page
-└── README.md       # Project documentation
 
 ---
 
